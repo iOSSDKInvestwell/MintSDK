@@ -7,25 +7,19 @@ let package = Package(
         .iOS(.v16)
     ],
     products: [
-        .library(
-            name: "MintSDK",
-            targets: ["MintFrameworks", "VoltFramework"]
-        ),
-        .library(
-            name: "MintFrameworks",
-            targets: ["MintFrameworks"]
-        )
+        .library(name: "MintSDK", targets: ["MintFrameworks", "VoltFramework"]),
+        .library(name: "MintFrameworks", targets: ["MintFrameworks"])
     ],
     targets: [
         .binaryTarget(
             name: "MintFrameworks",
-            url: "https://github.com/iOSSDKInvestwell/MintSDK/releases/download/4.1.5/MintFrameworks.xcframework.zip",
-            checksum: "c06537976e3e033dbbdcaa10cdc3bad005b93bc7b70dcf61f5bfff0a278673b0"
+            url: "https://github.com/iOSSDKInvestwell/MintSDK/releases/download/4.1.6/MintFrameworks.xcframework.zip",
+            checksum: "5646d17e700583ff8fb008feb1898fddb54bb60b2dade50c6c37d9d96ca9d74f"
         ),
         .binaryTarget(
             name: "VoltFramework",
-            url: "https://github.com/iOSSDKInvestwell/MintSDK/releases/download/4.1.5/VoltFramework.xcframework.zip",
-            checksum: "42e41d89f95fb38ccea75483bb1dec205449012e7746933d3bff4f906dcd09ec"
+            url: "https://github.com/iOSSDKInvestwell/MintSDK/releases/download/4.1.6/VoltFramework.xcframework.zip",
+            checksum: "ca51a0784ce7a938ab3d1169af34b4e8181f744f0f3f52d2f6a5d5a2a2513e75"
         )
     ]
 )
